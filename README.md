@@ -74,4 +74,5 @@ DeepSeek_V4_V4.1_RP_v3.5_AI思考专用.txt（AI 思考专用模块）
 ​高张力 / 复杂潜台词 / 高好感质变：建议启用思考模式（thinking={"type": "enabled"}、reasoning_effort="high"），并结合 AI思考专用.txt 中的双段式内视与阶梯规则。 
 
 ​快节奏日常：可切换为非思考模式（thinking={"type": "disabled"}、reasoning_effort="none"），并按 AI回话专用.txt 中的建议微调 temperature（如 0.6~1.1 区间单变量测试）。 
-
+注意，目前只进行中文对话思考过，在中文表现下，DeepSeek Pro 和 DeepSeek Flash 都有着较好的语言输出
+暂未测试过英语对话
