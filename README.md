@@ -4,9 +4,9 @@
 > 先道个歉：之前上传时因为疏漏缺了一部分内容，这个是更新后的版本；历史版本也留着呢，顺手点个 Star 呗～
 > （过往文件中的免责声明失效，新的免责声明在 v364文件中正式生效，若因为不遵守免责声明中的规定，导致经济损失以及法律问题，本人不承担一切后果）
 ### 参与整理/调试与适配模型
-- **共同整理与研发参与模型**：Gemini 4 Nano、GPT 6.1 Sol、Claude opus 5.5（声明文件中简称为 Claude）、DeepSeek V4 Pro/Flash，以及本人共同整理研发与调试产出[span_3](start_span)[span_3](end_span)[span_4](start_span)[span_4](end_span)[span_5](start_span)[span_5](end_span)
-- **套件主要适配与目标模型**：`deepseek-flash`（`DeepSeek-V4.1-Flash-1214`）与 `deepseek-v4-pro`（`DeepSeek-V4-Pro-0813`）[span_6](start_span)[span_6](end_span)[span_7](start_span)[span_7](end_span)
-
+- **共同整理与研发参与模型**：Gemini 4 Nano、GPT 6.1 Sol、Claude opus 5.5（声明文件中简称为 Claude）、DeepSeek V4 Pro/Flash，以及本人共同整理研发与调试产出
+- **套件主要适配与目标模型**：`deepseek-flash`（`DeepSeek-V4.1-Flash-1214`）与 `deepseek-v4-pro`（`DeepSeek-V4-Pro-0813`）
+- 
 ## DeepSeek V4 / V4.1 RP 提示词工程套件（v3.6.4 声明与版本说明修订版）
 
 > **重要提醒：看清文件、看清说明再动手！**  
